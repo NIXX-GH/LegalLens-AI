@@ -1,0 +1,26 @@
+# ---- Core API (Phase 1) ----
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20          # file upload support
+
+# ---- Document parsing (Phase 1) ----
+pdfplumber==0.11.4                # text-based PDF extraction
+pytesseract==0.3.13               # OCR wrapper (needs system Tesseract)
+pdf2image==1.17.0                 # render PDF pages to images for OCR
+Pillow==11.0.0
+
+# ---- Database (Phase 1+) ----
+sqlalchemy==2.0.36
+alembic==1.14.0                   # database migrations
+psycopg2-binary==2.9.10           # PostgreSQL driver
+
+# ---- Dev / quality tooling (Phase 0) ----
+ruff==0.8.4
+black==24.10.0
+pytest==8.3.4
+httpx==0.28.1                     # test client for FastAPI
+
+# NOTE: RAG dependencies (langchain, pgvector, etc.) are added in Phase 3
+# to keep the early environment lean and fast to install.

@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables & secrets — NEVER commit these
+.env
+*.env
+!.env.example
+
+# Uploaded documents (user data)
+data/uploads/*
+!data/uploads/.gitkeep
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Logs and local databases
+*.log
+*.sqlite3

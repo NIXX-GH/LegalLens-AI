@@ -1,0 +1,21 @@
+[project]
+name = "findoc-analyzer"
+version = "0.1.0"
+description = "AI-assisted financial document analyzer"
+requires-python = ">=3.10"
+
+[tool.black]
+line-length = 88
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+# E/W = pycodestyle, F = pyflakes, I = isort (import sorting),
+# B = bugbear (likely bugs), UP = pyupgrade (modernize syntax)
+select = ["E", "W", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
